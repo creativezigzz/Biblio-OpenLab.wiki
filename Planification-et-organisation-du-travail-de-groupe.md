@@ -3,6 +3,7 @@
 Notre groupe fonctionne par des rdv hebdomadaires sur Discord/Teams. Nous y faisons le point pour savoir à quels états d'avancements nous sommes ainsi que checker si l'ambiance est toujours correcte. Ces rdvs permettent également à chacun de poser les différentes questions qu'il se pose ou que le groupe se pose et d'essayer de les résoudre tous ensemble.
 
 Nous utilisons également un excel partagé pour y noter notre état d'avancement ainsi que les compétences visées : 
+![image](https://user-images.githubusercontent.com/64020049/205183140-3998db2c-0733-4b19-b2b9-ce5dfede3c33.png)
 
 
 # Avis personnels + Organisation
