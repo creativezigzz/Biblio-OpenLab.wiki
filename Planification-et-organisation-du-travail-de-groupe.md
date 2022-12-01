@@ -4,7 +4,7 @@ Notre groupe fonctionne par des rdv hebdomadaires sur Discord/Teams. Nous y fais
 
 Nous utilisons également un excel partagé pour y noter notre état d'avancement ainsi que les compétences visées : 
 ![image](https://user-images.githubusercontent.com/64020049/205183140-3998db2c-0733-4b19-b2b9-ce5dfede3c33.png)
-
+[EXCEL - Planification et orga 2022](https://ephec-my.sharepoint.com/:f:/g/personal/he201892_students_ephec_be/EojmYDEGnZdDmBKHlVfvgYcBXlVo8QWzw0Ob-Gey0clr7g?e=e0otmL)
 
 # Avis personnels + Organisation
 
